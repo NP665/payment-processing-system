@@ -1,0 +1,4 @@
+paths:
+  /purchase:
+    post:
+      summary: Purchase
