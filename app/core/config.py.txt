@@ -1,0 +1,7 @@
+import os
+
+AUTHORIZE_NET_API_LOGIN_ID = os.getenv("AUTHORIZE_NET_API_LOGIN_ID", "sandbox_login")
+AUTHORIZE_NET_TRANSACTION_KEY = os.getenv("AUTHORIZE_NET_TRANSACTION_KEY", "sandbox_key")
+
+JWT_SECRET_KEY = os.getenv("JWT_SECRET_KEY", "secret123")
+JWT_ALGORITHM = "HS256"

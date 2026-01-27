@@ -1,0 +1,9 @@
+from app.services.authorize_net_service import AuthorizeNetService
+
+class PaymentService:
+
+    def __init__(self):
+        self.gateway = AuthorizeNetService()
+
+    def purchase(self, amount: float):
+        return self.gateway.purchase(amount)
