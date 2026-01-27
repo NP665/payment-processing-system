@@ -40,5 +40,25 @@ The application exposes REST APIs secured using JWT authentication and persists 
 - Docker Compose
 
 ### Running the Application
-```bash
 docker-compose up --build
+
+The API will be available at:
+http://localhost:8000
+
+Environment Configuration:
+
+Authorize.Net sandbox credentials should be configured in environment variables:
+AUTHORIZE_NET_API_LOGIN_ID
+AUTHORIZE_NET_TRANSACTION_KEY
+
+Running Tests
+pytest --cov=app
+
+app/
+├── main.py → Application entry point
+├── api/ → API route definitions
+├── core/ → Configuration and security utilities
+├── db/ → Database models and session management
+├── schemas/ → Request/response schemas
+├── services/ → Business logic and Authorize.Net integration
+tests/ → Unit tests
